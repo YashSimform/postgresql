@@ -1,0 +1,23 @@
+{
+  "preset": "@shelf/jest-mongodb",
+  "testEnvironment": "node",
+  "testMatch": [
+    "**/test/**/*.e2e-spec.ts"
+  ],
+  "globalSetup": "./test/setup.ts",
+  "globalTeardown": "./test/teardown.ts",
+  "setupFilesAfterEnv": [
+    "./test/setupAfterEnv.ts"
+  ],
+  "moduleFileExtensions": [
+    "js",
+    "json",
+    "ts"
+  ],
+  "transform": {
+    "^.+\\.(t|j)s$": "ts-jest"
+  },
+  "collectCoverage": true,
+  "coverageDirectory": "./coverage",
+  "testTimeout": 30000
+}
